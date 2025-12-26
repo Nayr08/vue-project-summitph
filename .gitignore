@@ -36,3 +36,4 @@ coverage
 __screenshots__/
 # Videos
 public/videos/
+public/videos/*.mp4
